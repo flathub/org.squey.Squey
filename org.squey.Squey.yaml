@@ -8,7 +8,8 @@ finish-args:
   - --socket=fallback-x11
   - --share=network
   - --share=ipc
-  - --filesystem=~/.squey:create
+  - --filesystem=~/.squey
+  - --persist=.squey
   - --filesystem=xdg-config/wireshark:ro
   - --device=dri
   - --allow=devel
