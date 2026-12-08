@@ -20,5 +20,5 @@ modules:
       - cp -r files/* /app
     sources:
       - type: archive
-        url: https://squey.gitlab.io/squey/squey_flatpak_5.3.0.tar.xz
-        sha256: ecde25790a4caf90ab1b96ff3c9fe7a3c0a25038f99f37e596d3b1d4e6cdd67d
+        url: https://squey.gitlab.io/squey/squey_flatpak_5.3.1.tar.xz
+        sha256: c9dc86cd58c2141c212405a27f48f41c798dbed6e9ca11f8eab8c7d6c9890e5f
